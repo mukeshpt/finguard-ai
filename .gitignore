@@ -1,0 +1,35 @@
+# Environment & Secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+backend/.env
+frontend/.env
+
+# Python / Backend
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+finguard_ai.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.local
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
